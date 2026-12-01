@@ -1,14 +1,16 @@
 # Retail Customer Behavior & Shopping Trends Analysis
 
-An interactive retail analytics portfolio project exploring customer
-behavior, purchase patterns, product-category performance, subscription
-status, and age-group trends.
+An interactive retail analytics portfolio project exploring customer behavior, purchase patterns, product-category performance, subscription status, and age-group trends.
+
+## 🚀 Live Interactive Dashboard
+
+**Explore the deployed Streamlit application:**
+
+[👉 View Live Dashboard](https://retail-customer-behavior-analysis.streamlit.app/)
 
 ## Project Overview
 
-This project brings together Python, SQL, Power BI, and DAX to prepare
-and analyze retail customer data and present the results in an
-interactive dashboard.
+This project brings together Python, SQL, Power BI, and DAX to prepare and analyze retail customer data and present the results in an interactive dashboard.
 
 The Power BI dashboard includes: - KPI cards for Total Customers,
 Average Purchase Value, and Average Review Rating - Subscription Status
