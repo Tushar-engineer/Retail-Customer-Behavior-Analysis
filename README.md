@@ -23,7 +23,7 @@ Subscription Status, Gender, Product Category, and Shipping Type
 Add your dashboard screenshot to `05_Dashboard_Screenshots/` and use the
 following image reference:
 
-![Dashboard Overview](05_Dashboard_Screenshots/01_dashboard_overview.png)
+![Dashboard Overview](05_Dashboard_Screenshots/01_dashboard_overview.png.png)
 
 ## Baseline Dashboard Metrics
 
@@ -59,7 +59,7 @@ Retail-Customer-Behavior-Analysis/
 │   └── Retail_Customer_Behavior_Dashboard.pbix
 ├── 05_Dashboard_Screenshots/
 │   ├── 01_dashboard_overview.png
-│   └── 02_filtered_dashboard.png
+│   └── 02_filtered_dashboard.png.png.png
 ├── 06_Project_Report/
 │   └── Retail_Customer_Behavior_Project_Report.docx
 ├── README.md
