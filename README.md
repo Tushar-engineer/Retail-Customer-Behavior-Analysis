@@ -23,18 +23,17 @@ Subscription Status, Gender, Product Category, and Shipping Type
 Add your dashboard screenshot to `05_Dashboard_Screenshots/` and use the
 following image reference:
 
-![Dashboard
-Overview](05_Dashboard_Screenshots/01_dashboard_overview.png)
+![Dashboard Overview](05_Dashboard_Screenshots/01_dashboard_overview.png)
 
 ## Baseline Dashboard Metrics
 
 The following values are shown when all dashboard slicers are cleared:
 
-  Metric                       Value
-  ------------------------ ---------
-  Total Customers              3,900
-  Average Purchase Value     \$59.76
-  Average Review Rating         3.75
+| Metric | Value |
+|---|---:|
+| Total Customers | 3,900 |
+| Average Purchase Value | $59.76 |
+| Average Review Rating | 3.75 |
 
 The dashboard also shows a subscription split of approximately 27% Yes
 and 73% No.
