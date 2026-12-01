@@ -53,13 +53,13 @@ Retail-Customer-Behavior-Analysis/
 │   ├── customer_shopping_behavior.csv
 │   └── customer_shopping_behavior_cleaned.csv
 ├── 02_Python/
-│   └── data_cleaning.ipynb
+│   └── Customer_Shopping_Behavior_Analysis_Corrected.ipynb
 ├── 03_SQL/
-│   └── retail_analysis.sql
+│   └── customer_shopping_behavior_corrected.sql
 ├── 04_PowerBI/
-│   └── Retail_Customer_Behavior_Dashboard.pbix
+│   └── Retail_Customer_Analytics_Professional.pbix
 ├── 05_Dashboard_Screenshots/
-│   ├── 01_dashboard_overview.png
+│   ├── 01_dashboard_overview.png.png
 │   └── 02_filtered_dashboard.png.png
 ├── 06_Project_Report/
 │   └── Retail_Customer_Behavior_Project_Report.docx
@@ -94,7 +94,5 @@ The project report is available in `06_Project_Report/`.
 ## Notes
 
 -   Dashboard metrics above reflect the unfiltered baseline view.
--   Confirm the filenames and screenshot paths in this README match the
-    final repository before publishing.
 -   Add or update package dependencies in `requirements.txt` based on
     the Python libraries actually used in the notebook.
