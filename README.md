@@ -50,7 +50,8 @@ and 73% No.
 ``` text
 Retail-Customer-Behavior-Analysis/
 ├── 01_Dataset/
-│   └── retail_customer_behavior.csv
+│   ├── customer_shopping_behavior.csv
+│   └── customer_shopping_behavior_cleaned.csv
 ├── 02_Python/
 │   └── data_cleaning.ipynb
 ├── 03_SQL/
@@ -59,7 +60,7 @@ Retail-Customer-Behavior-Analysis/
 │   └── Retail_Customer_Behavior_Dashboard.pbix
 ├── 05_Dashboard_Screenshots/
 │   ├── 01_dashboard_overview.png
-│   └── 02_filtered_dashboard.png.png.png
+│   └── 02_filtered_dashboard.png.png
 ├── 06_Project_Report/
 │   └── Retail_Customer_Behavior_Project_Report.docx
 ├── README.md
